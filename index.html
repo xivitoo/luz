@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="content-language" content="es-ES" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+    <title>Luz by XivIoT – Precio de la luz hoy hora a hora (PVPC)</title>
+    <meta
+      name="description"
+      content="Consulta el precio de la luz hoy hora a hora (PVPC) en España. Descubre las horas más baratas y calcula el gasto de tus electrodomésticos con Luz by XivIoT."
+    />
+    <meta
+      name="keywords"
+      content="precio de la luz hoy, tarifa pvpc, precio electricidad hora a hora, luz por horas españa, hora más barata luz hoy, calculadora consumo eléctrico, Luz by XivIoT"
+    />
+    <meta name="author" content="XivIoT" />
+    <meta name="publisher" content="XivIoT" />
+    <meta name="creator" content="XivIoT" />
+    <meta name="application-name" content="Luz by XivIoT" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+
+    <!-- Geoetiquetas España -->
+    <meta name="geo.region" content="ES" />
+    <meta name="geo.placename" content="España" />
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content="Luz by XivIoT" />
+    <meta property="og:title" content="Luz by XivIoT – Precio de la luz hoy hora a hora (PVPC)" />
+    <meta
+      property="og:description"
+      content="Consulta el precio de la luz hoy hora a hora (PVPC) en España. Descubre las horas más baratas y calcula el gasto de tus electrodomésticos con Luz by XivIoT."
+    />
+    <meta property="og:image" content="./og-card.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Luz by XivIoT – Precio de la luz PVPC en España hora a hora" />
+    <meta property="og:url" content="./" />
+
+    <!-- Twitter / X Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Luz by XivIoT – Precio de la luz hoy hora a hora (PVPC)" />
+    <meta
+      name="twitter:description"
+      content="Consulta el precio de la luz hoy hora a hora (PVPC) en España. Descubre las horas más baratas y calcula el gasto de tus electrodomésticos con Luz by XivIoT."
+    />
+    <meta name="twitter:image" content="./og-card.jpg" />
+
+    <!-- PWA & Apple Safari -->
+    <meta name="theme-color" content="#000000" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Luz by XivIoT" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./pwa-192x192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="./pwa-512x512.png" />
+
+    <!-- Tipografías Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Inicialización inmediata de tema claro/oscuro sin parpadeo -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('luz_xiviot_theme_v1');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Datos estructurados JSON-LD (@graph) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "#organization",
+            "name": "XivIoT",
+            "url": "./",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "./pwa-512x512.png",
+              "width": 512,
+              "height": 512
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "#website",
+            "name": "Luz by XivIoT",
+            "url": "./",
+            "inLanguage": "es-ES",
+            "publisher": { "@id": "#organization" }
+          },
+          {
+            "@type": "WebApplication",
+            "@id": "#webapp",
+            "name": "Luz by XivIoT",
+            "url": "./",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "All",
+            "browserRequirements": "Requires JavaScript",
+            "inLanguage": "es-ES",
+            "description": "Aplicación web progresiva (PWA) para consultar el precio de la electricidad (PVPC) hora a hora en España, analizar las 24 franjas y calcular el gasto real de cada electrodoméstico sin conexión.",
+            "publisher": { "@id": "#organization" },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "Dataset",
+            "@id": "#dataset",
+            "name": "Precio horario de la electricidad PVPC en España",
+            "description": "Serie horaria oficial del Precio Voluntario para el Pequeño Consumidor (PVPC) en €/kWh publicada por Red Eléctrica (REData) para Península, Canarias, Baleares, Ceuta y Melilla.",
+            "inLanguage": "es-ES",
+            "spatialCoverage": {
+              "@type": "Country",
+              "name": "España"
+            },
+            "temporalCoverage": "P1D",
+            "creator": { "@id": "#organization" },
+            "isAccessibleForFree": true
+          },
+          {
+            "@type": "HowTo",
+            "@id": "#howto",
+            "name": "Cómo ahorrar en tu factura consultando el precio de la luz hora a hora con Luz by XivIoT",
+            "description": "Pasos rápidos para identificar las horas más económicas del día y programar tus electrodomésticos.",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "position": 1,
+                "name": "Selecciona tu zona eléctrica",
+                "text": "Elige Península, Canarias, Baleares, Ceuta o Melilla desde la cabecera o el panel lateral."
+              },
+              {
+                "@type": "HowToStep",
+                "position": 2,
+                "name": "Comprueba la franja actual y el gráfico de 24 horas",
+                "text": "Revisa si la hora actual es barata (verde), media (ámbar) o cara (roja) y localiza el mínimo del día."
+              },
+              {
+                "@type": "HowToStep",
+                "position": 3,
+                "name": "Calcula el ahorro con la calculadora",
+                "text": "Elige un electrodoméstico o introduce su potencia y duración para comparar el coste actual frente a la mejor franja continua del día."
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Qué es el precio PVPC de la luz?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "El PVPC (Precio Voluntario para el Pequeño Consumidor) es la tarifa regulada de electricidad en España cuyo coste en €/kWh cambia cada hora del día según el mercado eléctrico y se publica oficialmente a través de Red Eléctrica."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué significan los colores verde, ámbar y rojo en Luz by XivIoT?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Clasifican las 24 horas del día en tres tercios: verde indica las 8 horas más baratas, ámbar las 8 horas intermedias y rojo las 8 horas más caras."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿A qué hora se publican los precios de la luz de mañana?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Red Eléctrica publica los precios PVPC del día siguiente alrededor de las 20:15 (hora peninsular). Desde ese momento puedes cambiar a la vista Mañana en Luz by XivIoT."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Funciona la calculadora de consumo sin conexión a internet?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sí. Luz by XivIoT guarda en tu dispositivo los últimos precios consultados y dispone de un respaldo estático para que el listado horario y la calculadora funcionen sin conexión."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <main style="max-width: 720px; margin: 0 auto; padding: 32px 20px; font-family: 'Plus Jakarta Sans', sans-serif;">
+        <header>
+          <h1>Luz by XivIoT – Precio de la luz hoy hora a hora (PVPC)</h1>
+          <p>
+            Consulta el precio oficial de la electricidad PVPC en España en €/kWh hora a hora, identifica al instante las franjas más baratas del día y calcula cuánto te cuesta poner la lavadora, el lavavajillas o cargar tu coche eléctrico, incluso sin conexión.
+          </p>
+        </header>
+        <section>
+          <h2>Ventajas de Luz by XivIoT</h2>
+          <ul>
+            <li>Precio actual en €/kWh con comparativa frente a la media diaria y próxima hora más económica.</li>
+            <li>Gráfico interactivo y listado ordenado de las 24 horas para Península, Canarias, Baleares, Ceuta y Melilla.</li>
+            <li>Calculadora de electrodomésticos 100% operativa sin conexión con ahorro estimado frente a la mejor franja continua.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Preguntas frecuentes sobre el precio PVPC</h2>
+          <dl>
+            <dt>¿Qué es el precio PVPC de la luz?</dt>
+            <dd>Es la tarifa regulada en España cuyo precio en €/kWh varía cada hora del día según los datos oficiales de Red Eléctrica.</dd>
+            <dt>¿Qué significan los colores verde, ámbar y rojo?</dt>
+            <dd>Dividen las 24 horas del día en horas baratas (verde), medias (ámbar) y caras (rojo) para planificar tu consumo.</dd>
+            <dt>¿Cuándo salen los precios de mañana?</dt>
+            <dd>Cada día a partir de las 20:15 CET se habilita la consulta de las tarifas del día siguiente.</dd>
+            <dt>¿Funciona sin internet?</dt>
+            <dd>Sí, como aplicación web progresiva (PWA) almacena la última jornada consultada y un respaldo local para trabajar sin conexión.</dd>
+          </dl>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

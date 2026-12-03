@@ -1,0 +1,6 @@
+{
+  "name": "Luz by XivIoT",
+  "description": "Consulta el precio de la electricidad (PVPC) hora a hora en España, gráfico de 24 horas y calculadora de consumo offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
