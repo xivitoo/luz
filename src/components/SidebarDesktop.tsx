@@ -3,6 +3,7 @@ import {BarChart3, Calculator, Download, Moon, Sun, Zap} from 'lucide-react';
 import type {AppTab, DataStatus, DayMode, ZoneId} from '../types/electricity';
 import {ZONE_LIST} from '../types/electricity';
 import type {ThemeMode} from '../hooks/useTheme';
+import {BackToSuiteLink} from './BackToSuiteLink';
 import {BrandLogo} from './BrandLogo';
 import {KofiFooterButton} from './KofiFooterButton';
 
@@ -48,34 +49,23 @@ export const SidebarDesktop: React.FC<SidebarDesktopProps> = ({
   onInstallClick,
 }) => {
   return (
-    <aside className="hidden lg:flex lg:w-72 lg:shrink-0 lg:flex-col lg:justify-between lg:fixed lg:inset-y-0 lg:left-0 border-r border-neutral-200 bg-white dark:border-neutral-800 dark:bg-neutral-950 p-6">
+    <aside className="hidden lg:flex lg:w-80 lg:shrink-0 lg:flex-col lg:justify-between lg:fixed lg:inset-y-0 lg:left-0 border-r border-neutral-200 bg-white dark:border-neutral-800 dark:bg-neutral-950 p-5">
       <div className="space-y-6">
-        {/* Brand */}
-        <div className="flex items-center justify-between gap-3">
-          <div className="flex items-center gap-3 min-w-0">
-            <BrandLogo size="md" />
+        {/* Brand + Volver a la Suite */}
+        <div className="flex items-center justify-between gap-2">
+          <div className="flex items-center gap-2.5 min-w-0">
+            <BrandLogo size="sm" />
             <div className="min-w-0">
-              <div className="text-base font-bold tracking-tight text-neutral-950 dark:text-white truncate">
+              <div className="text-sm font-bold tracking-tight text-neutral-950 dark:text-white truncate">
                 Luz by XivIoT
               </div>
-              <div className="text-xs text-neutral-500 dark:text-neutral-400 truncate">
+              <div className="text-[11px] text-neutral-500 dark:text-neutral-400 truncate">
                 {getStatusLabel(status, isOnline)}
               </div>
             </div>
           </div>
 
-          <button
-            type="button"
-            onClick={onToggleTheme}
-            aria-label={theme === 'dark' ? 'Cambiar a tema claro' : 'Cambiar a tema oscuro'}
-            className="min-h-[44px] min-w-[44px] inline-flex items-center justify-center rounded-xl border border-neutral-200 bg-neutral-50 text-neutral-800 hover:bg-neutral-100 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-200 dark:hover:bg-neutral-800 transition-colors cursor-pointer shrink-0"
-          >
-            {theme === 'dark' ? (
-              <Sun className="h-4 w-4" aria-hidden="true" />
-            ) : (
-              <Moon className="h-4 w-4" aria-hidden="true" />
-            )}
-          </button>
+          <BackToSuiteLink />
         </div>
 
         {/* Navigation */}
@@ -158,6 +148,20 @@ export const SidebarDesktop: React.FC<SidebarDesktopProps> = ({
               </button>
             </div>
           </div>
+
+          <button
+            type="button"
+            onClick={onToggleTheme}
+            aria-label={theme === 'dark' ? 'Cambiar a tema claro' : 'Cambiar a tema oscuro'}
+            className="min-h-[44px] w-full inline-flex items-center justify-between gap-2 rounded-xl border border-neutral-200 bg-neutral-50 px-3.5 py-2 text-xs font-medium text-neutral-800 hover:bg-neutral-100 dark:border-neutral-700 dark:bg-neutral-800 dark:text-neutral-100 dark:hover:bg-neutral-700 transition-colors cursor-pointer"
+          >
+            <span>{theme === 'dark' ? 'Modo oscuro' : 'Modo claro'}</span>
+            {theme === 'dark' ? (
+              <Sun className="h-4 w-4 shrink-0" aria-hidden="true" />
+            ) : (
+              <Moon className="h-4 w-4 shrink-0" aria-hidden="true" />
+            )}
+          </button>
 
           {canInstall && (
             <button

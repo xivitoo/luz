@@ -152,7 +152,7 @@ export default function App() {
         onInstallClick={triggerInstall}
       />
 
-      <div className="flex-1 lg:pl-72 flex flex-col min-w-0">
+      <div className="flex-1 lg:pl-80 flex flex-col min-w-0">
         <HeaderMobile
           zone={zone}
           onZoneChange={handleZoneChange}
