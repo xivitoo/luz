@@ -129,6 +129,22 @@ export default function App() {
     if (metaDesc) {
       metaDesc.setAttribute('content', descByTab[activeTab]);
     }
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) {
+      ogTitle.setAttribute('content', titleByTab[activeTab]);
+    }
+    const ogDesc = document.querySelector('meta[property="og:description"]');
+    if (ogDesc) {
+      ogDesc.setAttribute('content', descByTab[activeTab]);
+    }
+    const twTitle = document.querySelector('meta[name="twitter:title"]');
+    if (twTitle) {
+      twTitle.setAttribute('content', titleByTab[activeTab]);
+    }
+    const twDesc = document.querySelector('meta[name="twitter:description"]');
+    if (twDesc) {
+      twDesc.setAttribute('content', descByTab[activeTab]);
+    }
   }, [activeTab, zone, dayMode]);
 
   const currentStatus: DataStatus = prices?.status ?? (isOnline ? 'online-fresh' : 'offline-cached');

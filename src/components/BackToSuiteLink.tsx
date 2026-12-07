@@ -6,7 +6,7 @@ interface BackToSuiteLinkProps {
   className?: string;
 }
 
-export const SUITE_URL = 'https://xivitoo.github.io/';
+export const SUITE_URL = 'https://xiviot.com/';
 
 export const BackToSuiteLink: React.FC<BackToSuiteLinkProps> = ({
   compact = false,

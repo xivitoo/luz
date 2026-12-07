@@ -47,6 +47,7 @@ jobs:
       - name: Compilar aplicación para GitHub Pages
         env:
           VITE_BASE_PATH: /${{ github.event.repository.name }}/
+          VITE_SITE_URL: https://xiviot.com/${{ github.event.repository.name }}/
         run: npm run build
 
       - name: Configurar GitHub Pages

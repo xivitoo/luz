@@ -46,7 +46,7 @@ async function fetchReeDay(dateStr, geoId) {
       const res = await fetch(url, {
         headers: {
           Accept: 'application/json',
-          'User-Agent': 'Luz-by-XivIoT/1.0 (+https://github.com/xiviot)',
+          'User-Agent': 'Luz-by-XivIoT/1.0 (+https://xiviot.com/)',
         },
       });
       if (!res.ok) {

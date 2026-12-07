@@ -1,17 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>./</loc>
+    <loc>https://xiviot.com/luz/</loc>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://xiviot.com/luz/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiviot.com/luz/" />
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>./og-card.jpg</image:loc>
+      <image:loc>https://xiviot.com/luz/og-card.jpg</image:loc>
       <image:title>Luz by XivIoT – Precio de la luz hoy hora a hora (PVPC)</image:title>
       <image:caption>Consulta el precio de la electricidad PVPC en España hora a hora y calcula el consumo.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>./pwa-512x512.png</image:loc>
+      <image:loc>https://xiviot.com/luz/pwa-512x512.png</image:loc>
       <image:title>Logo oficial de Luz by XivIoT</image:title>
     </image:image>
   </url>

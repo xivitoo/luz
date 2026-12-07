@@ -12,17 +12,25 @@
     />
     <meta
       name="keywords"
-      content="precio de la luz hoy, tarifa pvpc, precio electricidad hora a hora, luz por horas españa, hora más barata luz hoy, calculadora consumo eléctrico, Luz by XivIoT"
+      content="precio de la luz hoy, tarifa pvpc, precio electricidad hora a hora, luz por horas españa, hora más barata luz hoy, calculadora consumo eléctrico, Luz by XivIoT, XivIoT"
     />
     <meta name="author" content="XivIoT" />
     <meta name="publisher" content="XivIoT" />
     <meta name="creator" content="XivIoT" />
     <meta name="application-name" content="Luz by XivIoT" />
-    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="color-scheme" content="light dark" />
 
     <!-- Geoetiquetas España -->
     <meta name="geo.region" content="ES" />
     <meta name="geo.placename" content="España" />
+
+    <!-- Canonical & Hreflang -->
+    <link rel="canonical" href="https://xiviot.com/luz/" />
+    <link rel="alternate" hreflang="es-ES" href="https://xiviot.com/luz/" />
+    <link rel="alternate" hreflang="x-default" href="https://xiviot.com/luz/" />
 
     <!-- OpenGraph -->
     <meta property="og:type" content="website" />
@@ -33,20 +41,24 @@
       property="og:description"
       content="Consulta el precio de la luz hoy hora a hora (PVPC) en España. Descubre las horas más baratas y calcula el gasto de tus electrodomésticos con Luz by XivIoT."
     />
-    <meta property="og:image" content="./og-card.jpg" />
+    <meta property="og:url" content="https://xiviot.com/luz/" />
+    <meta property="og:image" content="https://xiviot.com/luz/og-card.jpg" />
+    <meta property="og:image:secure_url" content="https://xiviot.com/luz/og-card.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Luz by XivIoT – Precio de la luz PVPC en España hora a hora" />
-    <meta property="og:url" content="./" />
 
     <!-- Twitter / X Cards -->
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://xiviot.com/luz/" />
     <meta name="twitter:title" content="Luz by XivIoT – Precio de la luz hoy hora a hora (PVPC)" />
     <meta
       name="twitter:description"
       content="Consulta el precio de la luz hoy hora a hora (PVPC) en España. Descubre las horas más baratas y calcula el gasto de tus electrodomésticos con Luz by XivIoT."
     />
-    <meta name="twitter:image" content="./og-card.jpg" />
+    <meta name="twitter:image" content="https://xiviot.com/luz/og-card.jpg" />
+    <meta name="twitter:image:alt" content="Luz by XivIoT – Precio de la luz PVPC en España hora a hora" />
 
     <!-- PWA & Apple Safari -->
     <meta name="theme-color" content="#000000" />
@@ -87,35 +99,55 @@
         "@graph": [
           {
             "@type": "Organization",
-            "@id": "#organization",
+            "@id": "https://xiviot.com/#organization",
             "name": "XivIoT",
-            "url": "./",
+            "url": "https://xiviot.com/",
             "logo": {
               "@type": "ImageObject",
-              "url": "./pwa-512x512.png",
+              "url": "https://xiviot.com/luz/pwa-512x512.png",
               "width": 512,
               "height": 512
             }
           },
           {
             "@type": "WebSite",
-            "@id": "#website",
-            "name": "Luz by XivIoT",
-            "url": "./",
+            "@id": "https://xiviot.com/#website",
+            "name": "XivIoT",
+            "url": "https://xiviot.com/",
             "inLanguage": "es-ES",
-            "publisher": { "@id": "#organization" }
+            "publisher": { "@id": "https://xiviot.com/#organization" }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://xiviot.com/luz/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Suite XivIoT",
+                "item": "https://xiviot.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Luz by XivIoT",
+                "item": "https://xiviot.com/luz/"
+              }
+            ]
           },
           {
             "@type": "WebApplication",
-            "@id": "#webapp",
+            "@id": "https://xiviot.com/luz/#webapp",
             "name": "Luz by XivIoT",
-            "url": "./",
+            "url": "https://xiviot.com/luz/",
             "applicationCategory": "UtilitiesApplication",
             "operatingSystem": "All",
             "browserRequirements": "Requires JavaScript",
             "inLanguage": "es-ES",
+            "screenshot": "https://xiviot.com/luz/og-card.jpg",
             "description": "Aplicación web progresiva (PWA) para consultar el precio de la electricidad (PVPC) hora a hora en España, analizar las 24 franjas y calcular el gasto real de cada electrodoméstico sin conexión.",
-            "publisher": { "@id": "#organization" },
+            "isPartOf": { "@id": "https://xiviot.com/#website" },
+            "publisher": { "@id": "https://xiviot.com/#organization" },
             "offers": {
               "@type": "Offer",
               "price": "0",
@@ -124,8 +156,9 @@
           },
           {
             "@type": "Dataset",
-            "@id": "#dataset",
+            "@id": "https://xiviot.com/luz/#dataset",
             "name": "Precio horario de la electricidad PVPC en España",
+            "url": "https://xiviot.com/luz/",
             "description": "Serie horaria oficial del Precio Voluntario para el Pequeño Consumidor (PVPC) en €/kWh publicada por Red Eléctrica (REData) para Península, Canarias, Baleares, Ceuta y Melilla.",
             "inLanguage": "es-ES",
             "spatialCoverage": {
@@ -133,12 +166,12 @@
               "name": "España"
             },
             "temporalCoverage": "P1D",
-            "creator": { "@id": "#organization" },
+            "creator": { "@id": "https://xiviot.com/#organization" },
             "isAccessibleForFree": true
           },
           {
             "@type": "HowTo",
-            "@id": "#howto",
+            "@id": "https://xiviot.com/luz/#howto",
             "name": "Cómo ahorrar en tu factura consultando el precio de la luz hora a hora con Luz by XivIoT",
             "description": "Pasos rápidos para identificar las horas más económicas del día y programar tus electrodomésticos.",
             "step": [
@@ -164,7 +197,7 @@
           },
           {
             "@type": "FAQPage",
-            "@id": "#faq",
+            "@id": "https://xiviot.com/luz/#faq",
             "mainEntity": [
               {
                 "@type": "Question",
@@ -211,7 +244,7 @@
           <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px;">
             <strong style="font-size: 16px;">Luz by XivIoT</strong>
             <a
-              href="https://xivitoo.github.io/"
+              href="https://xiviot.com/"
               aria-label="Volver a la Suite"
               style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 8px 12px; border-radius: 12px; border: 1px solid #e5e5e5; background-color: #fafafa; color: #262626; font-size: 13px; font-weight: 500; text-decoration: none; white-space: nowrap;"
             >

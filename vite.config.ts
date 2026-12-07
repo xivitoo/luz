@@ -4,11 +4,29 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig, type Plugin} from 'vite';
 
+const DEFAULT_SUITE_ORIGIN = 'https://xiviot.com';
+const DEFAULT_APP_CANONICAL = 'https://xiviot.com/luz/';
+
 function normalizeBasePath(rawBase?: string): string {
   let base = (rawBase || '/').trim();
   if (!base.startsWith('/')) base = `/${base}`;
   if (!base.endsWith('/')) base = `${base}/`;
   return base;
+}
+
+function normalizeSiteUrl(rawSiteUrl: string | undefined, basePath: string): string {
+  const candidate = (rawSiteUrl || '').trim();
+  if (candidate) {
+    try {
+      const parsed = new URL(candidate);
+      const href = parsed.toString();
+      return href.endsWith('/') ? href : `${href}/`;
+    } catch {
+      // fall back to suite origin + basePath
+    }
+  }
+  const pathPart = basePath === '/' ? '/luz/' : basePath;
+  return new URL(pathPart, DEFAULT_SUITE_ORIGIN).toString();
 }
 
 function collectDistFiles(dir: string, rootDir: string): string[] {
@@ -27,7 +45,7 @@ function collectDistFiles(dir: string, rootDir: string): string[] {
   return results;
 }
 
-function luzPwaPlugin(basePath: string): Plugin {
+function luzPwaPlugin(basePath: string, siteUrl: string): Plugin {
   const buildVersion = `luz-xiviot-${Date.now()}`;
 
   const buildManifest = () =>
@@ -113,11 +131,10 @@ function luzPwaPlugin(basePath: string): Plugin {
     transformIndexHtml: {
       order: 'post',
       handler(html) {
-        const canonicalTags = `
-    <link rel="canonical" href="${basePath}" />
-    <link rel="alternate" hreflang="es-ES" href="${basePath}" />
-    <link rel="alternate" hreflang="x-default" href="${basePath}" />`;
-        return html.replace('</head>', `${canonicalTags}\n  </head>`);
+        if (siteUrl === DEFAULT_APP_CANONICAL) {
+          return html;
+        }
+        return html.split(DEFAULT_APP_CANONICAL).join(siteUrl);
       },
     },
     generateBundle() {
@@ -130,28 +147,56 @@ function luzPwaPlugin(basePath: string): Plugin {
     closeBundle(error?: Error) {
       if (error) return;
       const distDir = path.resolve(import.meta.dirname, 'dist');
-      const swPath = path.join(distDir, 'sw.js');
-      if (!fs.existsSync(swPath)) return;
 
-      const files = collectDistFiles(distDir, distDir);
-      const precacheUrls = Array.from(
-        new Set([basePath, ...files.map((file) => `${basePath}${file}`)]),
-      );
-      const template = fs.readFileSync(swPath, 'utf-8');
-      fs.writeFileSync(swPath, renderSwTemplate(template, precacheUrls), 'utf-8');
+      const swPath = path.join(distDir, 'sw.js');
+      if (fs.existsSync(swPath)) {
+        const files = collectDistFiles(distDir, distDir);
+        const precacheUrls = Array.from(
+          new Set([basePath, ...files.map((file) => `${basePath}${file}`)]),
+        );
+        const template = fs.readFileSync(swPath, 'utf-8');
+        fs.writeFileSync(swPath, renderSwTemplate(template, precacheUrls), 'utf-8');
+      }
+
+      const robotsPath = path.join(distDir, 'robots.txt');
+      if (fs.existsSync(robotsPath)) {
+        const robots = fs.readFileSync(robotsPath, 'utf-8');
+        fs.writeFileSync(
+          robotsPath,
+          robots.split(DEFAULT_APP_CANONICAL).join(siteUrl),
+          'utf-8',
+        );
+      }
+
+      const sitemapPath = path.join(distDir, 'sitemap.xml');
+      if (fs.existsSync(sitemapPath)) {
+        let sitemap = fs
+          .readFileSync(sitemapPath, 'utf-8')
+          .split(DEFAULT_APP_CANONICAL)
+          .join(siteUrl);
+        const todayIso = new Date().toISOString().split('T')[0];
+        if (!sitemap.includes('<lastmod>')) {
+          sitemap = sitemap.replace(
+            `<loc>${siteUrl}</loc>`,
+            `<loc>${siteUrl}</loc>\n    <lastmod>${todayIso}</lastmod>`,
+          );
+        }
+        fs.writeFileSync(sitemapPath, sitemap, 'utf-8');
+      }
     },
   };
 }
 
 export default defineConfig(() => {
   const basePath = normalizeBasePath(process.env.VITE_BASE_PATH);
+  const siteUrl = normalizeSiteUrl(process.env.VITE_SITE_URL, basePath);
 
   return {
     base: basePath,
     plugins: [
       react(),
       tailwindcss(),
-      luzPwaPlugin(basePath),
+      luzPwaPlugin(basePath, siteUrl),
       {
         name: 'copy-unbundled-src-assets',
         apply: 'build',
