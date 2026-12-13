@@ -1,158 +1,158 @@
 {
   "source": "REData (Red Eléctrica)",
-  "date": "2026-12-12",
-  "updatedAt": "2026-12-11T20:46:28.000+01:00",
-  "generatedAt": "2026-12-12T10:41:03.895Z",
+  "date": "2026-12-13",
+  "updatedAt": "2026-12-12T20:46:07.000+01:00",
+  "generatedAt": "2026-12-13T08:49:34.924Z",
   "zones": {
     "peninsula": {
       "zone": "peninsula",
       "label": "Península",
       "geoId": 8741,
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "hours": [
         {
           "hour": 0,
-          "datetime": "2026-12-12T00:00:00.000+01:00",
-          "priceMwh": 220.11,
-          "priceKwh": 0.22011
+          "datetime": "2026-12-13T00:00:00.000+01:00",
+          "priceMwh": 228.15,
+          "priceKwh": 0.22815
         },
         {
           "hour": 1,
-          "datetime": "2026-12-12T01:00:00.000+01:00",
-          "priceMwh": 195.64,
-          "priceKwh": 0.19564
+          "datetime": "2026-12-13T01:00:00.000+01:00",
+          "priceMwh": 216.41,
+          "priceKwh": 0.21641
         },
         {
           "hour": 2,
-          "datetime": "2026-12-12T02:00:00.000+01:00",
-          "priceMwh": 184.46,
-          "priceKwh": 0.18446
+          "datetime": "2026-12-13T02:00:00.000+01:00",
+          "priceMwh": 205.84,
+          "priceKwh": 0.20584
         },
         {
           "hour": 3,
-          "datetime": "2026-12-12T03:00:00.000+01:00",
-          "priceMwh": 182.68,
-          "priceKwh": 0.18268
+          "datetime": "2026-12-13T03:00:00.000+01:00",
+          "priceMwh": 196.54,
+          "priceKwh": 0.19654
         },
         {
           "hour": 4,
-          "datetime": "2026-12-12T04:00:00.000+01:00",
-          "priceMwh": 182.19,
-          "priceKwh": 0.18219
+          "datetime": "2026-12-13T04:00:00.000+01:00",
+          "priceMwh": 193.44,
+          "priceKwh": 0.19344
         },
         {
           "hour": 5,
-          "datetime": "2026-12-12T05:00:00.000+01:00",
-          "priceMwh": 184.47,
-          "priceKwh": 0.18447
+          "datetime": "2026-12-13T05:00:00.000+01:00",
+          "priceMwh": 202.41,
+          "priceKwh": 0.20241
         },
         {
           "hour": 6,
-          "datetime": "2026-12-12T06:00:00.000+01:00",
-          "priceMwh": 193.73,
-          "priceKwh": 0.19373
+          "datetime": "2026-12-13T06:00:00.000+01:00",
+          "priceMwh": 209.04,
+          "priceKwh": 0.20904
         },
         {
           "hour": 7,
-          "datetime": "2026-12-12T07:00:00.000+01:00",
-          "priceMwh": 215.35,
-          "priceKwh": 0.21535
+          "datetime": "2026-12-13T07:00:00.000+01:00",
+          "priceMwh": 221.83,
+          "priceKwh": 0.22183
         },
         {
           "hour": 8,
-          "datetime": "2026-12-12T08:00:00.000+01:00",
-          "priceMwh": 236.32,
-          "priceKwh": 0.23632
+          "datetime": "2026-12-13T08:00:00.000+01:00",
+          "priceMwh": 239.18,
+          "priceKwh": 0.23918
         },
         {
           "hour": 9,
-          "datetime": "2026-12-12T09:00:00.000+01:00",
-          "priceMwh": 222.19,
-          "priceKwh": 0.22219
+          "datetime": "2026-12-13T09:00:00.000+01:00",
+          "priceMwh": 197.63,
+          "priceKwh": 0.19763
         },
         {
           "hour": 10,
-          "datetime": "2026-12-12T10:00:00.000+01:00",
-          "priceMwh": 184.62,
-          "priceKwh": 0.18462
+          "datetime": "2026-12-13T10:00:00.000+01:00",
+          "priceMwh": 167.87,
+          "priceKwh": 0.16787
         },
         {
           "hour": 11,
-          "datetime": "2026-12-12T11:00:00.000+01:00",
-          "priceMwh": 168.88,
-          "priceKwh": 0.16888
+          "datetime": "2026-12-13T11:00:00.000+01:00",
+          "priceMwh": 155.08,
+          "priceKwh": 0.15508
         },
         {
           "hour": 12,
-          "datetime": "2026-12-12T12:00:00.000+01:00",
-          "priceMwh": 156.2,
-          "priceKwh": 0.1562
+          "datetime": "2026-12-13T12:00:00.000+01:00",
+          "priceMwh": 154.54,
+          "priceKwh": 0.15454
         },
         {
           "hour": 13,
-          "datetime": "2026-12-12T13:00:00.000+01:00",
-          "priceMwh": 162.7,
-          "priceKwh": 0.1627
+          "datetime": "2026-12-13T13:00:00.000+01:00",
+          "priceMwh": 144.39,
+          "priceKwh": 0.14439
         },
         {
           "hour": 14,
-          "datetime": "2026-12-12T14:00:00.000+01:00",
-          "priceMwh": 166.01,
-          "priceKwh": 0.16601
+          "datetime": "2026-12-13T14:00:00.000+01:00",
+          "priceMwh": 142.68,
+          "priceKwh": 0.14268
         },
         {
           "hour": 15,
-          "datetime": "2026-12-12T15:00:00.000+01:00",
-          "priceMwh": 175.09,
-          "priceKwh": 0.17509
+          "datetime": "2026-12-13T15:00:00.000+01:00",
+          "priceMwh": 158.27,
+          "priceKwh": 0.15827
         },
         {
           "hour": 16,
-          "datetime": "2026-12-12T16:00:00.000+01:00",
-          "priceMwh": 195.23,
-          "priceKwh": 0.19523
+          "datetime": "2026-12-13T16:00:00.000+01:00",
+          "priceMwh": 197.95,
+          "priceKwh": 0.19795
         },
         {
           "hour": 17,
-          "datetime": "2026-12-12T17:00:00.000+01:00",
-          "priceMwh": 221.25,
-          "priceKwh": 0.22125
+          "datetime": "2026-12-13T17:00:00.000+01:00",
+          "priceMwh": 243.6,
+          "priceKwh": 0.2436
         },
         {
           "hour": 18,
-          "datetime": "2026-12-12T18:00:00.000+01:00",
-          "priceMwh": 248.64,
-          "priceKwh": 0.24864
+          "datetime": "2026-12-13T18:00:00.000+01:00",
+          "priceMwh": 255.23,
+          "priceKwh": 0.25523
         },
         {
           "hour": 19,
-          "datetime": "2026-12-12T19:00:00.000+01:00",
-          "priceMwh": 266.72,
-          "priceKwh": 0.26672
+          "datetime": "2026-12-13T19:00:00.000+01:00",
+          "priceMwh": 260.28,
+          "priceKwh": 0.26028
         },
         {
           "hour": 20,
-          "datetime": "2026-12-12T20:00:00.000+01:00",
-          "priceMwh": 268.64,
-          "priceKwh": 0.26864
+          "datetime": "2026-12-13T20:00:00.000+01:00",
+          "priceMwh": 257.56,
+          "priceKwh": 0.25756
         },
         {
           "hour": 21,
-          "datetime": "2026-12-12T21:00:00.000+01:00",
-          "priceMwh": 265,
-          "priceKwh": 0.265
+          "datetime": "2026-12-13T21:00:00.000+01:00",
+          "priceMwh": 248.17,
+          "priceKwh": 0.24817
         },
         {
           "hour": 22,
-          "datetime": "2026-12-12T22:00:00.000+01:00",
-          "priceMwh": 248.16,
-          "priceKwh": 0.24816
+          "datetime": "2026-12-13T22:00:00.000+01:00",
+          "priceMwh": 244.91,
+          "priceKwh": 0.24491
         },
         {
           "hour": 23,
-          "datetime": "2026-12-12T23:00:00.000+01:00",
-          "priceMwh": 250.5,
-          "priceKwh": 0.2505
+          "datetime": "2026-12-13T23:00:00.000+01:00",
+          "priceMwh": 227.35,
+          "priceKwh": 0.22735
         }
       ]
     },
@@ -160,151 +160,151 @@
       "zone": "canarias",
       "label": "Canarias",
       "geoId": 8742,
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "hours": [
         {
           "hour": 0,
-          "datetime": "2026-12-12T01:00:00.000+01:00",
-          "priceMwh": 195.64,
-          "priceKwh": 0.19564
+          "datetime": "2026-12-13T01:00:00.000+01:00",
+          "priceMwh": 216.41,
+          "priceKwh": 0.21641
         },
         {
           "hour": 1,
-          "datetime": "2026-12-12T02:00:00.000+01:00",
-          "priceMwh": 184.46,
-          "priceKwh": 0.18446
+          "datetime": "2026-12-13T02:00:00.000+01:00",
+          "priceMwh": 205.84,
+          "priceKwh": 0.20584
         },
         {
           "hour": 2,
-          "datetime": "2026-12-12T03:00:00.000+01:00",
-          "priceMwh": 182.68,
-          "priceKwh": 0.18268
+          "datetime": "2026-12-13T03:00:00.000+01:00",
+          "priceMwh": 196.54,
+          "priceKwh": 0.19654
         },
         {
           "hour": 3,
-          "datetime": "2026-12-12T04:00:00.000+01:00",
-          "priceMwh": 182.19,
-          "priceKwh": 0.18219
+          "datetime": "2026-12-13T04:00:00.000+01:00",
+          "priceMwh": 193.44,
+          "priceKwh": 0.19344
         },
         {
           "hour": 4,
-          "datetime": "2026-12-12T05:00:00.000+01:00",
-          "priceMwh": 184.47,
-          "priceKwh": 0.18447
+          "datetime": "2026-12-13T05:00:00.000+01:00",
+          "priceMwh": 202.41,
+          "priceKwh": 0.20241
         },
         {
           "hour": 5,
-          "datetime": "2026-12-12T06:00:00.000+01:00",
-          "priceMwh": 193.73,
-          "priceKwh": 0.19373
+          "datetime": "2026-12-13T06:00:00.000+01:00",
+          "priceMwh": 209.04,
+          "priceKwh": 0.20904
         },
         {
           "hour": 6,
-          "datetime": "2026-12-12T07:00:00.000+01:00",
-          "priceMwh": 215.35,
-          "priceKwh": 0.21535
+          "datetime": "2026-12-13T07:00:00.000+01:00",
+          "priceMwh": 221.83,
+          "priceKwh": 0.22183
         },
         {
           "hour": 7,
-          "datetime": "2026-12-12T08:00:00.000+01:00",
-          "priceMwh": 236.32,
-          "priceKwh": 0.23632
+          "datetime": "2026-12-13T08:00:00.000+01:00",
+          "priceMwh": 239.18,
+          "priceKwh": 0.23918
         },
         {
           "hour": 8,
-          "datetime": "2026-12-12T09:00:00.000+01:00",
-          "priceMwh": 222.19,
-          "priceKwh": 0.22219
+          "datetime": "2026-12-13T09:00:00.000+01:00",
+          "priceMwh": 197.63,
+          "priceKwh": 0.19763
         },
         {
           "hour": 9,
-          "datetime": "2026-12-12T10:00:00.000+01:00",
-          "priceMwh": 184.62,
-          "priceKwh": 0.18462
+          "datetime": "2026-12-13T10:00:00.000+01:00",
+          "priceMwh": 167.87,
+          "priceKwh": 0.16787
         },
         {
           "hour": 10,
-          "datetime": "2026-12-12T11:00:00.000+01:00",
-          "priceMwh": 168.88,
-          "priceKwh": 0.16888
+          "datetime": "2026-12-13T11:00:00.000+01:00",
+          "priceMwh": 155.08,
+          "priceKwh": 0.15508
         },
         {
           "hour": 11,
-          "datetime": "2026-12-12T12:00:00.000+01:00",
-          "priceMwh": 156.2,
-          "priceKwh": 0.1562
+          "datetime": "2026-12-13T12:00:00.000+01:00",
+          "priceMwh": 154.54,
+          "priceKwh": 0.15454
         },
         {
           "hour": 12,
-          "datetime": "2026-12-12T13:00:00.000+01:00",
-          "priceMwh": 162.7,
-          "priceKwh": 0.1627
+          "datetime": "2026-12-13T13:00:00.000+01:00",
+          "priceMwh": 144.39,
+          "priceKwh": 0.14439
         },
         {
           "hour": 13,
-          "datetime": "2026-12-12T14:00:00.000+01:00",
-          "priceMwh": 166.01,
-          "priceKwh": 0.16601
+          "datetime": "2026-12-13T14:00:00.000+01:00",
+          "priceMwh": 142.68,
+          "priceKwh": 0.14268
         },
         {
           "hour": 14,
-          "datetime": "2026-12-12T15:00:00.000+01:00",
-          "priceMwh": 175.09,
-          "priceKwh": 0.17509
+          "datetime": "2026-12-13T15:00:00.000+01:00",
+          "priceMwh": 158.27,
+          "priceKwh": 0.15827
         },
         {
           "hour": 15,
-          "datetime": "2026-12-12T16:00:00.000+01:00",
-          "priceMwh": 195.23,
-          "priceKwh": 0.19523
+          "datetime": "2026-12-13T16:00:00.000+01:00",
+          "priceMwh": 197.95,
+          "priceKwh": 0.19795
         },
         {
           "hour": 16,
-          "datetime": "2026-12-12T17:00:00.000+01:00",
-          "priceMwh": 221.25,
-          "priceKwh": 0.22125
+          "datetime": "2026-12-13T17:00:00.000+01:00",
+          "priceMwh": 243.6,
+          "priceKwh": 0.2436
         },
         {
           "hour": 17,
-          "datetime": "2026-12-12T18:00:00.000+01:00",
-          "priceMwh": 248.64,
-          "priceKwh": 0.24864
+          "datetime": "2026-12-13T18:00:00.000+01:00",
+          "priceMwh": 255.23,
+          "priceKwh": 0.25523
         },
         {
           "hour": 18,
-          "datetime": "2026-12-12T19:00:00.000+01:00",
-          "priceMwh": 266.72,
-          "priceKwh": 0.26672
+          "datetime": "2026-12-13T19:00:00.000+01:00",
+          "priceMwh": 260.28,
+          "priceKwh": 0.26028
         },
         {
           "hour": 19,
-          "datetime": "2026-12-12T20:00:00.000+01:00",
-          "priceMwh": 268.64,
-          "priceKwh": 0.26864
+          "datetime": "2026-12-13T20:00:00.000+01:00",
+          "priceMwh": 257.56,
+          "priceKwh": 0.25756
         },
         {
           "hour": 20,
-          "datetime": "2026-12-12T21:00:00.000+01:00",
-          "priceMwh": 265,
-          "priceKwh": 0.265
+          "datetime": "2026-12-13T21:00:00.000+01:00",
+          "priceMwh": 248.17,
+          "priceKwh": 0.24817
         },
         {
           "hour": 21,
-          "datetime": "2026-12-12T22:00:00.000+01:00",
-          "priceMwh": 248.16,
-          "priceKwh": 0.24816
+          "datetime": "2026-12-13T22:00:00.000+01:00",
+          "priceMwh": 244.91,
+          "priceKwh": 0.24491
         },
         {
           "hour": 22,
-          "datetime": "2026-12-12T23:00:00.000+01:00",
-          "priceMwh": 250.5,
-          "priceKwh": 0.2505
+          "datetime": "2026-12-13T23:00:00.000+01:00",
+          "priceMwh": 227.35,
+          "priceKwh": 0.22735
         },
         {
           "hour": 23,
-          "datetime": "2026-12-12T00:00:00.000+01:00",
-          "priceMwh": 220.11,
-          "priceKwh": 0.22011
+          "datetime": "2026-12-13T00:00:00.000+01:00",
+          "priceMwh": 228.15,
+          "priceKwh": 0.22815
         }
       ]
     },
@@ -312,151 +312,151 @@
       "zone": "baleares",
       "label": "Baleares",
       "geoId": 8743,
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "hours": [
         {
           "hour": 0,
-          "datetime": "2026-12-12T00:00:00.000+01:00",
-          "priceMwh": 220.11,
-          "priceKwh": 0.22011
+          "datetime": "2026-12-13T00:00:00.000+01:00",
+          "priceMwh": 228.15,
+          "priceKwh": 0.22815
         },
         {
           "hour": 1,
-          "datetime": "2026-12-12T01:00:00.000+01:00",
-          "priceMwh": 195.64,
-          "priceKwh": 0.19564
+          "datetime": "2026-12-13T01:00:00.000+01:00",
+          "priceMwh": 216.41,
+          "priceKwh": 0.21641
         },
         {
           "hour": 2,
-          "datetime": "2026-12-12T02:00:00.000+01:00",
-          "priceMwh": 184.46,
-          "priceKwh": 0.18446
+          "datetime": "2026-12-13T02:00:00.000+01:00",
+          "priceMwh": 205.84,
+          "priceKwh": 0.20584
         },
         {
           "hour": 3,
-          "datetime": "2026-12-12T03:00:00.000+01:00",
-          "priceMwh": 182.68,
-          "priceKwh": 0.18268
+          "datetime": "2026-12-13T03:00:00.000+01:00",
+          "priceMwh": 196.54,
+          "priceKwh": 0.19654
         },
         {
           "hour": 4,
-          "datetime": "2026-12-12T04:00:00.000+01:00",
-          "priceMwh": 182.19,
-          "priceKwh": 0.18219
+          "datetime": "2026-12-13T04:00:00.000+01:00",
+          "priceMwh": 193.44,
+          "priceKwh": 0.19344
         },
         {
           "hour": 5,
-          "datetime": "2026-12-12T05:00:00.000+01:00",
-          "priceMwh": 184.47,
-          "priceKwh": 0.18447
+          "datetime": "2026-12-13T05:00:00.000+01:00",
+          "priceMwh": 202.41,
+          "priceKwh": 0.20241
         },
         {
           "hour": 6,
-          "datetime": "2026-12-12T06:00:00.000+01:00",
-          "priceMwh": 193.73,
-          "priceKwh": 0.19373
+          "datetime": "2026-12-13T06:00:00.000+01:00",
+          "priceMwh": 209.04,
+          "priceKwh": 0.20904
         },
         {
           "hour": 7,
-          "datetime": "2026-12-12T07:00:00.000+01:00",
-          "priceMwh": 215.35,
-          "priceKwh": 0.21535
+          "datetime": "2026-12-13T07:00:00.000+01:00",
+          "priceMwh": 221.83,
+          "priceKwh": 0.22183
         },
         {
           "hour": 8,
-          "datetime": "2026-12-12T08:00:00.000+01:00",
-          "priceMwh": 236.32,
-          "priceKwh": 0.23632
+          "datetime": "2026-12-13T08:00:00.000+01:00",
+          "priceMwh": 239.18,
+          "priceKwh": 0.23918
         },
         {
           "hour": 9,
-          "datetime": "2026-12-12T09:00:00.000+01:00",
-          "priceMwh": 222.19,
-          "priceKwh": 0.22219
+          "datetime": "2026-12-13T09:00:00.000+01:00",
+          "priceMwh": 197.63,
+          "priceKwh": 0.19763
         },
         {
           "hour": 10,
-          "datetime": "2026-12-12T10:00:00.000+01:00",
-          "priceMwh": 184.62,
-          "priceKwh": 0.18462
+          "datetime": "2026-12-13T10:00:00.000+01:00",
+          "priceMwh": 167.87,
+          "priceKwh": 0.16787
         },
         {
           "hour": 11,
-          "datetime": "2026-12-12T11:00:00.000+01:00",
-          "priceMwh": 168.88,
-          "priceKwh": 0.16888
+          "datetime": "2026-12-13T11:00:00.000+01:00",
+          "priceMwh": 155.08,
+          "priceKwh": 0.15508
         },
         {
           "hour": 12,
-          "datetime": "2026-12-12T12:00:00.000+01:00",
-          "priceMwh": 156.2,
-          "priceKwh": 0.1562
+          "datetime": "2026-12-13T12:00:00.000+01:00",
+          "priceMwh": 154.54,
+          "priceKwh": 0.15454
         },
         {
           "hour": 13,
-          "datetime": "2026-12-12T13:00:00.000+01:00",
-          "priceMwh": 162.7,
-          "priceKwh": 0.1627
+          "datetime": "2026-12-13T13:00:00.000+01:00",
+          "priceMwh": 144.39,
+          "priceKwh": 0.14439
         },
         {
           "hour": 14,
-          "datetime": "2026-12-12T14:00:00.000+01:00",
-          "priceMwh": 166.01,
-          "priceKwh": 0.16601
+          "datetime": "2026-12-13T14:00:00.000+01:00",
+          "priceMwh": 142.68,
+          "priceKwh": 0.14268
         },
         {
           "hour": 15,
-          "datetime": "2026-12-12T15:00:00.000+01:00",
-          "priceMwh": 175.09,
-          "priceKwh": 0.17509
+          "datetime": "2026-12-13T15:00:00.000+01:00",
+          "priceMwh": 158.27,
+          "priceKwh": 0.15827
         },
         {
           "hour": 16,
-          "datetime": "2026-12-12T16:00:00.000+01:00",
-          "priceMwh": 195.23,
-          "priceKwh": 0.19523
+          "datetime": "2026-12-13T16:00:00.000+01:00",
+          "priceMwh": 197.95,
+          "priceKwh": 0.19795
         },
         {
           "hour": 17,
-          "datetime": "2026-12-12T17:00:00.000+01:00",
-          "priceMwh": 221.25,
-          "priceKwh": 0.22125
+          "datetime": "2026-12-13T17:00:00.000+01:00",
+          "priceMwh": 243.6,
+          "priceKwh": 0.2436
         },
         {
           "hour": 18,
-          "datetime": "2026-12-12T18:00:00.000+01:00",
-          "priceMwh": 248.64,
-          "priceKwh": 0.24864
+          "datetime": "2026-12-13T18:00:00.000+01:00",
+          "priceMwh": 255.23,
+          "priceKwh": 0.25523
         },
         {
           "hour": 19,
-          "datetime": "2026-12-12T19:00:00.000+01:00",
-          "priceMwh": 266.72,
-          "priceKwh": 0.26672
+          "datetime": "2026-12-13T19:00:00.000+01:00",
+          "priceMwh": 260.28,
+          "priceKwh": 0.26028
         },
         {
           "hour": 20,
-          "datetime": "2026-12-12T20:00:00.000+01:00",
-          "priceMwh": 268.64,
-          "priceKwh": 0.26864
+          "datetime": "2026-12-13T20:00:00.000+01:00",
+          "priceMwh": 257.56,
+          "priceKwh": 0.25756
         },
         {
           "hour": 21,
-          "datetime": "2026-12-12T21:00:00.000+01:00",
-          "priceMwh": 265,
-          "priceKwh": 0.265
+          "datetime": "2026-12-13T21:00:00.000+01:00",
+          "priceMwh": 248.17,
+          "priceKwh": 0.24817
         },
         {
           "hour": 22,
-          "datetime": "2026-12-12T22:00:00.000+01:00",
-          "priceMwh": 248.16,
-          "priceKwh": 0.24816
+          "datetime": "2026-12-13T22:00:00.000+01:00",
+          "priceMwh": 244.91,
+          "priceKwh": 0.24491
         },
         {
           "hour": 23,
-          "datetime": "2026-12-12T23:00:00.000+01:00",
-          "priceMwh": 250.5,
-          "priceKwh": 0.2505
+          "datetime": "2026-12-13T23:00:00.000+01:00",
+          "priceMwh": 227.35,
+          "priceKwh": 0.22735
         }
       ]
     },
@@ -464,151 +464,151 @@
       "zone": "ceuta",
       "label": "Ceuta",
       "geoId": 8744,
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "hours": [
         {
           "hour": 0,
-          "datetime": "2026-12-12T00:00:00.000+01:00",
-          "priceMwh": 220.11,
-          "priceKwh": 0.22011
+          "datetime": "2026-12-13T00:00:00.000+01:00",
+          "priceMwh": 228.15,
+          "priceKwh": 0.22815
         },
         {
           "hour": 1,
-          "datetime": "2026-12-12T01:00:00.000+01:00",
-          "priceMwh": 195.64,
-          "priceKwh": 0.19564
+          "datetime": "2026-12-13T01:00:00.000+01:00",
+          "priceMwh": 216.41,
+          "priceKwh": 0.21641
         },
         {
           "hour": 2,
-          "datetime": "2026-12-12T02:00:00.000+01:00",
-          "priceMwh": 184.46,
-          "priceKwh": 0.18446
+          "datetime": "2026-12-13T02:00:00.000+01:00",
+          "priceMwh": 205.84,
+          "priceKwh": 0.20584
         },
         {
           "hour": 3,
-          "datetime": "2026-12-12T03:00:00.000+01:00",
-          "priceMwh": 182.68,
-          "priceKwh": 0.18268
+          "datetime": "2026-12-13T03:00:00.000+01:00",
+          "priceMwh": 196.54,
+          "priceKwh": 0.19654
         },
         {
           "hour": 4,
-          "datetime": "2026-12-12T04:00:00.000+01:00",
-          "priceMwh": 182.19,
-          "priceKwh": 0.18219
+          "datetime": "2026-12-13T04:00:00.000+01:00",
+          "priceMwh": 193.44,
+          "priceKwh": 0.19344
         },
         {
           "hour": 5,
-          "datetime": "2026-12-12T05:00:00.000+01:00",
-          "priceMwh": 184.47,
-          "priceKwh": 0.18447
+          "datetime": "2026-12-13T05:00:00.000+01:00",
+          "priceMwh": 202.41,
+          "priceKwh": 0.20241
         },
         {
           "hour": 6,
-          "datetime": "2026-12-12T06:00:00.000+01:00",
-          "priceMwh": 193.73,
-          "priceKwh": 0.19373
+          "datetime": "2026-12-13T06:00:00.000+01:00",
+          "priceMwh": 209.04,
+          "priceKwh": 0.20904
         },
         {
           "hour": 7,
-          "datetime": "2026-12-12T07:00:00.000+01:00",
-          "priceMwh": 215.35,
-          "priceKwh": 0.21535
+          "datetime": "2026-12-13T07:00:00.000+01:00",
+          "priceMwh": 221.83,
+          "priceKwh": 0.22183
         },
         {
           "hour": 8,
-          "datetime": "2026-12-12T08:00:00.000+01:00",
-          "priceMwh": 236.32,
-          "priceKwh": 0.23632
+          "datetime": "2026-12-13T08:00:00.000+01:00",
+          "priceMwh": 239.18,
+          "priceKwh": 0.23918
         },
         {
           "hour": 9,
-          "datetime": "2026-12-12T09:00:00.000+01:00",
-          "priceMwh": 222.19,
-          "priceKwh": 0.22219
+          "datetime": "2026-12-13T09:00:00.000+01:00",
+          "priceMwh": 197.63,
+          "priceKwh": 0.19763
         },
         {
           "hour": 10,
-          "datetime": "2026-12-12T10:00:00.000+01:00",
-          "priceMwh": 184.62,
-          "priceKwh": 0.18462
+          "datetime": "2026-12-13T10:00:00.000+01:00",
+          "priceMwh": 167.87,
+          "priceKwh": 0.16787
         },
         {
           "hour": 11,
-          "datetime": "2026-12-12T11:00:00.000+01:00",
-          "priceMwh": 168.88,
-          "priceKwh": 0.16888
+          "datetime": "2026-12-13T11:00:00.000+01:00",
+          "priceMwh": 155.08,
+          "priceKwh": 0.15508
         },
         {
           "hour": 12,
-          "datetime": "2026-12-12T12:00:00.000+01:00",
-          "priceMwh": 156.2,
-          "priceKwh": 0.1562
+          "datetime": "2026-12-13T12:00:00.000+01:00",
+          "priceMwh": 154.54,
+          "priceKwh": 0.15454
         },
         {
           "hour": 13,
-          "datetime": "2026-12-12T13:00:00.000+01:00",
-          "priceMwh": 162.7,
-          "priceKwh": 0.1627
+          "datetime": "2026-12-13T13:00:00.000+01:00",
+          "priceMwh": 144.39,
+          "priceKwh": 0.14439
         },
         {
           "hour": 14,
-          "datetime": "2026-12-12T14:00:00.000+01:00",
-          "priceMwh": 166.01,
-          "priceKwh": 0.16601
+          "datetime": "2026-12-13T14:00:00.000+01:00",
+          "priceMwh": 142.68,
+          "priceKwh": 0.14268
         },
         {
           "hour": 15,
-          "datetime": "2026-12-12T15:00:00.000+01:00",
-          "priceMwh": 175.09,
-          "priceKwh": 0.17509
+          "datetime": "2026-12-13T15:00:00.000+01:00",
+          "priceMwh": 158.27,
+          "priceKwh": 0.15827
         },
         {
           "hour": 16,
-          "datetime": "2026-12-12T16:00:00.000+01:00",
-          "priceMwh": 195.23,
-          "priceKwh": 0.19523
+          "datetime": "2026-12-13T16:00:00.000+01:00",
+          "priceMwh": 197.95,
+          "priceKwh": 0.19795
         },
         {
           "hour": 17,
-          "datetime": "2026-12-12T17:00:00.000+01:00",
-          "priceMwh": 221.25,
-          "priceKwh": 0.22125
+          "datetime": "2026-12-13T17:00:00.000+01:00",
+          "priceMwh": 243.6,
+          "priceKwh": 0.2436
         },
         {
           "hour": 18,
-          "datetime": "2026-12-12T18:00:00.000+01:00",
-          "priceMwh": 248.64,
-          "priceKwh": 0.24864
+          "datetime": "2026-12-13T18:00:00.000+01:00",
+          "priceMwh": 255.23,
+          "priceKwh": 0.25523
         },
         {
           "hour": 19,
-          "datetime": "2026-12-12T19:00:00.000+01:00",
-          "priceMwh": 266.72,
-          "priceKwh": 0.26672
+          "datetime": "2026-12-13T19:00:00.000+01:00",
+          "priceMwh": 260.28,
+          "priceKwh": 0.26028
         },
         {
           "hour": 20,
-          "datetime": "2026-12-12T20:00:00.000+01:00",
-          "priceMwh": 268.64,
-          "priceKwh": 0.26864
+          "datetime": "2026-12-13T20:00:00.000+01:00",
+          "priceMwh": 257.56,
+          "priceKwh": 0.25756
         },
         {
           "hour": 21,
-          "datetime": "2026-12-12T21:00:00.000+01:00",
-          "priceMwh": 265,
-          "priceKwh": 0.265
+          "datetime": "2026-12-13T21:00:00.000+01:00",
+          "priceMwh": 248.17,
+          "priceKwh": 0.24817
         },
         {
           "hour": 22,
-          "datetime": "2026-12-12T22:00:00.000+01:00",
-          "priceMwh": 248.16,
-          "priceKwh": 0.24816
+          "datetime": "2026-12-13T22:00:00.000+01:00",
+          "priceMwh": 244.91,
+          "priceKwh": 0.24491
         },
         {
           "hour": 23,
-          "datetime": "2026-12-12T23:00:00.000+01:00",
-          "priceMwh": 250.5,
-          "priceKwh": 0.2505
+          "datetime": "2026-12-13T23:00:00.000+01:00",
+          "priceMwh": 227.35,
+          "priceKwh": 0.22735
         }
       ]
     },
@@ -616,151 +616,151 @@
       "zone": "melilla",
       "label": "Melilla",
       "geoId": 8745,
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "hours": [
         {
           "hour": 0,
-          "datetime": "2026-12-12T00:00:00.000+01:00",
-          "priceMwh": 220.11,
-          "priceKwh": 0.22011
+          "datetime": "2026-12-13T00:00:00.000+01:00",
+          "priceMwh": 228.15,
+          "priceKwh": 0.22815
         },
         {
           "hour": 1,
-          "datetime": "2026-12-12T01:00:00.000+01:00",
-          "priceMwh": 195.64,
-          "priceKwh": 0.19564
+          "datetime": "2026-12-13T01:00:00.000+01:00",
+          "priceMwh": 216.41,
+          "priceKwh": 0.21641
         },
         {
           "hour": 2,
-          "datetime": "2026-12-12T02:00:00.000+01:00",
-          "priceMwh": 184.46,
-          "priceKwh": 0.18446
+          "datetime": "2026-12-13T02:00:00.000+01:00",
+          "priceMwh": 205.84,
+          "priceKwh": 0.20584
         },
         {
           "hour": 3,
-          "datetime": "2026-12-12T03:00:00.000+01:00",
-          "priceMwh": 182.68,
-          "priceKwh": 0.18268
+          "datetime": "2026-12-13T03:00:00.000+01:00",
+          "priceMwh": 196.54,
+          "priceKwh": 0.19654
         },
         {
           "hour": 4,
-          "datetime": "2026-12-12T04:00:00.000+01:00",
-          "priceMwh": 182.19,
-          "priceKwh": 0.18219
+          "datetime": "2026-12-13T04:00:00.000+01:00",
+          "priceMwh": 193.44,
+          "priceKwh": 0.19344
         },
         {
           "hour": 5,
-          "datetime": "2026-12-12T05:00:00.000+01:00",
-          "priceMwh": 184.47,
-          "priceKwh": 0.18447
+          "datetime": "2026-12-13T05:00:00.000+01:00",
+          "priceMwh": 202.41,
+          "priceKwh": 0.20241
         },
         {
           "hour": 6,
-          "datetime": "2026-12-12T06:00:00.000+01:00",
-          "priceMwh": 193.73,
-          "priceKwh": 0.19373
+          "datetime": "2026-12-13T06:00:00.000+01:00",
+          "priceMwh": 209.04,
+          "priceKwh": 0.20904
         },
         {
           "hour": 7,
-          "datetime": "2026-12-12T07:00:00.000+01:00",
-          "priceMwh": 215.35,
-          "priceKwh": 0.21535
+          "datetime": "2026-12-13T07:00:00.000+01:00",
+          "priceMwh": 221.83,
+          "priceKwh": 0.22183
         },
         {
           "hour": 8,
-          "datetime": "2026-12-12T08:00:00.000+01:00",
-          "priceMwh": 236.32,
-          "priceKwh": 0.23632
+          "datetime": "2026-12-13T08:00:00.000+01:00",
+          "priceMwh": 239.18,
+          "priceKwh": 0.23918
         },
         {
           "hour": 9,
-          "datetime": "2026-12-12T09:00:00.000+01:00",
-          "priceMwh": 222.19,
-          "priceKwh": 0.22219
+          "datetime": "2026-12-13T09:00:00.000+01:00",
+          "priceMwh": 197.63,
+          "priceKwh": 0.19763
         },
         {
           "hour": 10,
-          "datetime": "2026-12-12T10:00:00.000+01:00",
-          "priceMwh": 184.62,
-          "priceKwh": 0.18462
+          "datetime": "2026-12-13T10:00:00.000+01:00",
+          "priceMwh": 167.87,
+          "priceKwh": 0.16787
         },
         {
           "hour": 11,
-          "datetime": "2026-12-12T11:00:00.000+01:00",
-          "priceMwh": 168.88,
-          "priceKwh": 0.16888
+          "datetime": "2026-12-13T11:00:00.000+01:00",
+          "priceMwh": 155.08,
+          "priceKwh": 0.15508
         },
         {
           "hour": 12,
-          "datetime": "2026-12-12T12:00:00.000+01:00",
-          "priceMwh": 156.2,
-          "priceKwh": 0.1562
+          "datetime": "2026-12-13T12:00:00.000+01:00",
+          "priceMwh": 154.54,
+          "priceKwh": 0.15454
         },
         {
           "hour": 13,
-          "datetime": "2026-12-12T13:00:00.000+01:00",
-          "priceMwh": 162.7,
-          "priceKwh": 0.1627
+          "datetime": "2026-12-13T13:00:00.000+01:00",
+          "priceMwh": 144.39,
+          "priceKwh": 0.14439
         },
         {
           "hour": 14,
-          "datetime": "2026-12-12T14:00:00.000+01:00",
-          "priceMwh": 166.01,
-          "priceKwh": 0.16601
+          "datetime": "2026-12-13T14:00:00.000+01:00",
+          "priceMwh": 142.68,
+          "priceKwh": 0.14268
         },
         {
           "hour": 15,
-          "datetime": "2026-12-12T15:00:00.000+01:00",
-          "priceMwh": 175.09,
-          "priceKwh": 0.17509
+          "datetime": "2026-12-13T15:00:00.000+01:00",
+          "priceMwh": 158.27,
+          "priceKwh": 0.15827
         },
         {
           "hour": 16,
-          "datetime": "2026-12-12T16:00:00.000+01:00",
-          "priceMwh": 195.23,
-          "priceKwh": 0.19523
+          "datetime": "2026-12-13T16:00:00.000+01:00",
+          "priceMwh": 197.95,
+          "priceKwh": 0.19795
         },
         {
           "hour": 17,
-          "datetime": "2026-12-12T17:00:00.000+01:00",
-          "priceMwh": 221.25,
-          "priceKwh": 0.22125
+          "datetime": "2026-12-13T17:00:00.000+01:00",
+          "priceMwh": 243.6,
+          "priceKwh": 0.2436
         },
         {
           "hour": 18,
-          "datetime": "2026-12-12T18:00:00.000+01:00",
-          "priceMwh": 248.64,
-          "priceKwh": 0.24864
+          "datetime": "2026-12-13T18:00:00.000+01:00",
+          "priceMwh": 255.23,
+          "priceKwh": 0.25523
         },
         {
           "hour": 19,
-          "datetime": "2026-12-12T19:00:00.000+01:00",
-          "priceMwh": 266.72,
-          "priceKwh": 0.26672
+          "datetime": "2026-12-13T19:00:00.000+01:00",
+          "priceMwh": 260.28,
+          "priceKwh": 0.26028
         },
         {
           "hour": 20,
-          "datetime": "2026-12-12T20:00:00.000+01:00",
-          "priceMwh": 268.64,
-          "priceKwh": 0.26864
+          "datetime": "2026-12-13T20:00:00.000+01:00",
+          "priceMwh": 257.56,
+          "priceKwh": 0.25756
         },
         {
           "hour": 21,
-          "datetime": "2026-12-12T21:00:00.000+01:00",
-          "priceMwh": 265,
-          "priceKwh": 0.265
+          "datetime": "2026-12-13T21:00:00.000+01:00",
+          "priceMwh": 248.17,
+          "priceKwh": 0.24817
         },
         {
           "hour": 22,
-          "datetime": "2026-12-12T22:00:00.000+01:00",
-          "priceMwh": 248.16,
-          "priceKwh": 0.24816
+          "datetime": "2026-12-13T22:00:00.000+01:00",
+          "priceMwh": 244.91,
+          "priceKwh": 0.24491
         },
         {
           "hour": 23,
-          "datetime": "2026-12-12T23:00:00.000+01:00",
-          "priceMwh": 250.5,
-          "priceKwh": 0.2505
+          "datetime": "2026-12-13T23:00:00.000+01:00",
+          "priceMwh": 227.35,
+          "priceKwh": 0.22735
         }
       ]
     }
