@@ -2,7 +2,7 @@
   "source": "REData (Red Eléctrica)",
   "date": "2026-12-27",
   "updatedAt": "2026-12-26T20:45:56.000+01:00",
-  "generatedAt": "2026-12-26T23:52:52.004Z",
+  "generatedAt": "2026-12-27T13:24:10.547Z",
   "zones": {
     "peninsula": {
       "zone": "peninsula",
@@ -160,7 +160,7 @@
       "zone": "canarias",
       "label": "Canarias",
       "geoId": 8742,
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "hours": [
         {
           "hour": 0,
