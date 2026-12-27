@@ -38,7 +38,7 @@ function collectDistFiles(dir: string, rootDir: string): string[] {
       results.push(...collectDistFiles(fullPath, rootDir));
     } else {
       const rel = path.relative(rootDir, fullPath).split(path.sep).join('/');
-      if (rel === 'sw.js' || rel.endsWith('.map')) continue;
+      if (rel === 'luz-sw.js' || rel === 'sw.js' || rel.endsWith('.map')) continue;
       results.push(rel);
     }
   }
@@ -46,14 +46,14 @@ function collectDistFiles(dir: string, rootDir: string): string[] {
 }
 
 function luzPwaPlugin(basePath: string, siteUrl: string): Plugin {
-  const buildVersion = `luz-xiviot-${Date.now()}`;
+  const buildVersion = `${Date.now()}`;
 
   const buildManifest = () =>
     JSON.stringify(
       {
         id: basePath,
         name: 'Luz by XivIoT',
-        short_name: 'Luz by XivIoT',
+        short_name: 'Luz XivIoT',
         description:
           'Consulta el precio de la electricidad (PVPC) hora a hora en España con gráfico de 24 horas y calculadora offline.',
         lang: 'es-ES',
@@ -61,8 +61,8 @@ function luzPwaPlugin(basePath: string, siteUrl: string): Plugin {
         scope: basePath,
         display: 'standalone',
         orientation: 'portrait-primary',
-        theme_color: '#000000',
-        background_color: '#000000',
+        theme_color: '#f4fbf9',
+        background_color: '#0e1514',
         categories: ['utilities', 'finance'],
         icons: [
           {
@@ -101,19 +101,19 @@ function luzPwaPlugin(basePath: string, siteUrl: string): Plugin {
     configureServer(server) {
       server.middlewares.use((req, res, next) => {
         const reqPath = (req.url || '').split('?')[0];
-        if (reqPath === `${basePath}manifest.webmanifest` || reqPath === '/manifest.webmanifest') {
+        if (reqPath === `${basePath}manifest.json` || reqPath === '/manifest.json') {
           res.setHeader('Content-Type', 'application/manifest+json; charset=utf-8');
           res.end(buildManifest());
           return;
         }
-        if (reqPath === `${basePath}sw.js` || reqPath === '/sw.js') {
-          const swTemplatePath = path.resolve(import.meta.dirname, 'public/sw.js');
+        if (reqPath === `${basePath}luz-sw.js` || reqPath === '/luz-sw.js') {
+          const swTemplatePath = path.resolve(import.meta.dirname, 'public/luz-sw.js');
           if (fs.existsSync(swTemplatePath)) {
             const raw = fs.readFileSync(swTemplatePath, 'utf-8');
             const devPrecache = [
               basePath,
               `${basePath}index.html`,
-              `${basePath}manifest.webmanifest`,
+              `${basePath}manifest.json`,
               `${basePath}pwa-192x192.png`,
               `${basePath}pwa-512x512.png`,
               `${basePath}apple-touch-icon.png`,
@@ -140,7 +140,7 @@ function luzPwaPlugin(basePath: string, siteUrl: string): Plugin {
     generateBundle() {
       this.emitFile({
         type: 'asset',
-        fileName: 'manifest.webmanifest',
+        fileName: 'manifest.json',
         source: buildManifest(),
       });
     },
@@ -148,7 +148,7 @@ function luzPwaPlugin(basePath: string, siteUrl: string): Plugin {
       if (error) return;
       const distDir = path.resolve(import.meta.dirname, 'dist');
 
-      const swPath = path.join(distDir, 'sw.js');
+      const swPath = path.join(distDir, 'luz-sw.js');
       if (fs.existsSync(swPath)) {
         const files = collectDistFiles(distDir, distDir);
         const precacheUrls = Array.from(
@@ -193,6 +193,21 @@ export default defineConfig(() => {
 
   return {
     base: basePath,
+    build: {
+      rolldownOptions: {
+        output: {
+          manualChunks(id: string) {
+            if (id.includes('node_modules/react') || id.includes('node_modules/react-dom')) {
+              return 'vendor-react';
+            }
+            if (id.includes('node_modules/lucide-react')) {
+              return 'vendor-icons';
+            }
+            return undefined;
+          },
+        },
+      },
+    },
     plugins: [
       react(),
       tailwindcss(),

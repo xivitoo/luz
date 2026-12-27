@@ -1,4 +1,5 @@
 import React, {useMemo, useState} from 'react';
+import {CheckCircle2, Sparkles} from 'lucide-react';
 import type {DailyPrices, DayMode} from '../types/electricity';
 import {APPLIANCE_PRESETS, compareApplianceUsage} from '../utils/calculator';
 import {
@@ -80,34 +81,34 @@ export const ApplianceCalculator: React.FC<ApplianceCalculatorProps> = ({
   return (
     <section
       aria-labelledby="calculadora-heading"
-      className="rounded-2xl border border-neutral-200 bg-white p-5 sm:p-6 dark:border-neutral-800 dark:bg-neutral-900"
+      className="rounded-[24px] border border-[var(--md-outline-variant)]/45 bg-[var(--md-surface-container-low)] p-5 sm:p-6"
     >
       <div className="flex flex-wrap items-baseline justify-between gap-2">
         <div>
           <h2
             id="calculadora-heading"
-            className="text-base font-semibold tracking-tight text-neutral-950 dark:text-white"
+            className="text-base font-semibold tracking-tight text-[var(--md-on-surface)]"
           >
             Calculadora de electrodomésticos
           </h2>
-          <p className="mt-0.5 text-xs text-neutral-500 dark:text-neutral-400">
-            Calcula el coste real y descubre la franja continua más barata del día, incluso sin conexión.
+          <p className="mt-0.5 text-xs text-[var(--md-on-surface-variant)]">
+            Coste real y mejor franja continua del día · 100% offline.
           </p>
         </div>
-        <span className="font-mono-tabular text-xs font-medium text-neutral-500 dark:text-neutral-400">
+        <span className="tabular-nums text-xs font-semibold text-[var(--md-secondary)]">
           {result.energyKwh.toLocaleString('es-ES', {
             minimumFractionDigits: 2,
             maximumFractionDigits: 2,
           })}{' '}
-          kWh estimados
+          kWh
         </span>
       </div>
 
       {/* Presets grid */}
       <div className="mt-4">
-        <label className="block text-xs font-medium text-neutral-600 dark:text-neutral-400 mb-2">
+        <span className="block text-xs font-medium text-[var(--md-on-surface-variant)] mb-2">
           Electrodoméstico
-        </label>
+        </span>
         <div
           className={`grid gap-2 ${
             compact ? 'grid-cols-2 sm:grid-cols-3' : 'grid-cols-2 sm:grid-cols-3 lg:grid-cols-5'
@@ -120,19 +121,19 @@ export const ApplianceCalculator: React.FC<ApplianceCalculatorProps> = ({
                 key={preset.id}
                 type="button"
                 onClick={() => handleSelectPreset(preset.id)}
-                className={`min-h-[44px] rounded-xl border px-3 py-2 text-left transition-colors cursor-pointer ${
+                className={`md-transition min-h-[44px] rounded-2xl border px-3 py-2.5 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--md-primary)] cursor-pointer ${
                   active
-                    ? 'border-neutral-900 bg-neutral-900 text-white dark:border-white dark:bg-white dark:text-neutral-950'
-                    : 'border-neutral-200 bg-neutral-50 text-neutral-800 hover:border-neutral-300 dark:border-neutral-800 dark:bg-neutral-950 dark:text-neutral-200 dark:hover:border-neutral-700'
+                    ? 'border-transparent bg-[var(--md-secondary-container)] text-[var(--md-on-secondary-container)]'
+                    : 'border-[var(--md-outline-variant)]/40 bg-[var(--md-surface-container-lowest)] text-[var(--md-on-surface)] hover:bg-[var(--md-surface-container-high)]'
                 }`}
               >
                 <div className="text-xs font-semibold truncate">{preset.name}</div>
                 {preset.id !== 'custom' && (
                   <div
-                    className={`mt-0.5 font-mono-tabular text-[11px] truncate ${
+                    className={`mt-0.5 tabular-nums text-[11px] truncate ${
                       active
-                        ? 'text-neutral-300 dark:text-neutral-600'
-                        : 'text-neutral-500 dark:text-neutral-400'
+                        ? 'text-[var(--md-on-secondary-container)]/80'
+                        : 'text-[var(--md-on-surface-variant)]'
                     }`}
                   >
                     {preset.powerW.toLocaleString('es-ES')} W · {preset.durationMin} min
@@ -150,20 +151,20 @@ export const ApplianceCalculator: React.FC<ApplianceCalculatorProps> = ({
           <div className="flex items-center justify-between mb-1.5">
             <label
               htmlFor="calc-power-input"
-              className="text-xs font-medium text-neutral-600 dark:text-neutral-400"
+              className="text-xs font-medium text-[var(--md-on-surface-variant)]"
             >
               Potencia
             </label>
-            <div className="inline-flex rounded-lg border border-neutral-200 bg-neutral-100 p-0.5 dark:border-neutral-800 dark:bg-neutral-950">
+            <div className="inline-flex rounded-full border border-[var(--md-outline-variant)]/45 bg-[var(--md-surface-container-high)] p-0.5">
               {(['W', 'kW'] as PowerUnit[]).map((unit) => (
                 <button
                   key={unit}
                   type="button"
                   onClick={() => setPowerUnit(unit)}
-                  className={`min-h-[32px] min-w-[36px] rounded-md px-2 text-xs font-mono-tabular font-medium cursor-pointer transition-colors ${
+                  className={`md-transition min-h-[30px] min-w-[38px] rounded-full px-2.5 text-xs font-mono-tabular font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--md-primary)] cursor-pointer ${
                     powerUnit === unit
-                      ? 'bg-neutral-900 text-white dark:bg-white dark:text-neutral-950'
-                      : 'text-neutral-600 dark:text-neutral-400'
+                      ? 'bg-[var(--md-secondary-container)] text-[var(--md-on-secondary-container)]'
+                      : 'text-[var(--md-on-surface-variant)]'
                   }`}
                 >
                   {unit}
@@ -178,7 +179,7 @@ export const ApplianceCalculator: React.FC<ApplianceCalculatorProps> = ({
             step={powerUnit === 'W' ? '50' : '0.1'}
             value={displayedPower}
             onChange={(e) => handlePowerChange(e.target.value)}
-            className="min-h-[44px] w-full rounded-xl border border-neutral-200 bg-white px-3.5 py-2 font-mono-tabular text-sm font-semibold text-neutral-950 focus:border-neutral-900 focus:outline-none dark:border-neutral-800 dark:bg-neutral-950 dark:text-white dark:focus:border-white"
+            className="md-transition min-h-[44px] w-full rounded-2xl border border-[var(--md-outline-variant)]/55 bg-[var(--md-surface-container-lowest)] px-4 py-2 tabular-nums text-sm font-semibold text-[var(--md-on-surface)] focus:border-[var(--md-primary)] focus:outline-none focus:ring-2 focus:ring-[var(--md-primary)]/25"
           />
         </div>
 
@@ -186,20 +187,20 @@ export const ApplianceCalculator: React.FC<ApplianceCalculatorProps> = ({
           <div className="flex items-center justify-between mb-1.5">
             <label
               htmlFor="calc-duration-input"
-              className="text-xs font-medium text-neutral-600 dark:text-neutral-400"
+              className="text-xs font-medium text-[var(--md-on-surface-variant)]"
             >
               Duración
             </label>
-            <div className="inline-flex rounded-lg border border-neutral-200 bg-neutral-100 p-0.5 dark:border-neutral-800 dark:bg-neutral-950">
+            <div className="inline-flex rounded-full border border-[var(--md-outline-variant)]/45 bg-[var(--md-surface-container-high)] p-0.5">
               {(['min', 'h'] as DurationUnit[]).map((unit) => (
                 <button
                   key={unit}
                   type="button"
                   onClick={() => setDurationUnit(unit)}
-                  className={`min-h-[32px] min-w-[36px] rounded-md px-2 text-xs font-mono-tabular font-medium cursor-pointer transition-colors ${
+                  className={`md-transition min-h-[30px] min-w-[38px] rounded-full px-2.5 text-xs font-mono-tabular font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--md-primary)] cursor-pointer ${
                     durationUnit === unit
-                      ? 'bg-neutral-900 text-white dark:bg-white dark:text-neutral-950'
-                      : 'text-neutral-600 dark:text-neutral-400'
+                      ? 'bg-[var(--md-secondary-container)] text-[var(--md-on-secondary-container)]'
+                      : 'text-[var(--md-on-surface-variant)]'
                   }`}
                 >
                   {unit}
@@ -214,57 +215,61 @@ export const ApplianceCalculator: React.FC<ApplianceCalculatorProps> = ({
             step={durationUnit === 'min' ? '5' : '0.25'}
             value={displayedDuration}
             onChange={(e) => handleDurationChange(e.target.value)}
-            className="min-h-[44px] w-full rounded-xl border border-neutral-200 bg-white px-3.5 py-2 font-mono-tabular text-sm font-semibold text-neutral-950 focus:border-neutral-900 focus:outline-none dark:border-neutral-800 dark:bg-neutral-950 dark:text-white dark:focus:border-white"
+            className="md-transition min-h-[44px] w-full rounded-2xl border border-[var(--md-outline-variant)]/55 bg-[var(--md-surface-container-lowest)] px-4 py-2 tabular-nums text-sm font-semibold text-[var(--md-on-surface)] focus:border-[var(--md-primary)] focus:outline-none focus:ring-2 focus:ring-[var(--md-primary)]/25"
           />
         </div>
       </div>
 
-      {/* Instant comparison summary */}
-      <div className="mt-6 grid grid-cols-1 sm:grid-cols-3 border-t border-neutral-200 dark:border-neutral-800 divide-y sm:divide-y-0 sm:divide-x divide-neutral-200 dark:divide-neutral-800 pt-4 sm:pt-0">
-        <div className="py-3 sm:py-4 sm:pr-4">
-          <div className="text-xs font-medium text-neutral-500 dark:text-neutral-400">
-            {dayMode === 'today' ? 'Si lo pones ahora' : `Empezando a las ${formatHourShort(comparisonStartHour)}`}
+      {/* Instant comparison tonal tiles */}
+      <div className="mt-5 grid grid-cols-1 gap-2.5 sm:grid-cols-3">
+        <div className="rounded-2xl border border-[var(--md-outline-variant)]/35 bg-[var(--md-surface-container-lowest)] p-4">
+          <div className="text-xs font-medium text-[var(--md-on-surface-variant)]">
+            {dayMode === 'today'
+              ? 'Si lo pones ahora'
+              : `Inicio ${formatHourShort(comparisonStartHour)}`}
           </div>
-          <div className="mt-1 font-mono-tabular text-2xl font-bold text-neutral-950 dark:text-white">
+          <div className="mt-1 tabular-nums text-2xl font-bold text-[var(--md-on-surface)]">
             {formatEuroPrecise(result.costNow)}
           </div>
-          <div className="mt-0.5 font-mono-tabular text-xs text-neutral-500 dark:text-neutral-400">
-            Inicio {formatHourShort(comparisonStartHour)}
+          <div className="mt-0.5 font-mono-tabular text-xs text-[var(--md-on-surface-variant)]">
+            Desde {formatHourShort(comparisonStartHour)}
           </div>
         </div>
 
-        <div className="py-3 sm:py-4 sm:px-4">
-          <div className="text-xs font-medium text-neutral-500 dark:text-neutral-400">
+        <div className="rounded-2xl bg-[var(--md-success-container)]/65 border border-[var(--md-outline-variant)]/30 p-4">
+          <div className="text-xs font-medium text-[var(--md-on-success-container)]">
             Mejor franja del día
           </div>
-          <div className="mt-1 font-mono-tabular text-2xl font-bold text-emerald-700 dark:text-emerald-400">
+          <div className="mt-1 tabular-nums text-2xl font-bold text-[var(--md-success)]">
             {formatEuroPrecise(result.costBest)}
           </div>
-          <div className="mt-0.5 font-mono-tabular text-xs text-neutral-600 dark:text-neutral-400">
-            Ventana {bestWindowLabel}
+          <div className="mt-0.5 font-mono-tabular text-xs text-[var(--md-on-success-container)]/85">
+            {bestWindowLabel}
           </div>
         </div>
 
-        <div className="py-3 sm:py-4 sm:pl-4">
-          <div className="text-xs font-medium text-neutral-500 dark:text-neutral-400">
+        <div className="rounded-2xl border border-[var(--md-outline-variant)]/35 bg-[var(--md-surface-container-lowest)] p-4">
+          <div className="text-xs font-medium text-[var(--md-on-surface-variant)]">
             Ahorro estimado
           </div>
           {result.isAlreadyBest ? (
             <>
-              <div className="mt-1 font-mono-tabular text-xl font-bold text-emerald-700 dark:text-emerald-400">
+              <div className="mt-1 tabular-nums text-2xl font-bold text-[var(--md-success)]">
                 0,000 €
               </div>
-              <div className="mt-0.5 text-xs text-emerald-700 dark:text-emerald-400 font-medium">
-                Ya estás en la franja óptima
+              <div className="mt-0.5 inline-flex items-center gap-1 text-xs font-semibold text-[var(--md-success)]">
+                <CheckCircle2 width={13} height={13} className="h-[13px] w-[13px]" aria-hidden="true" />
+                <span>Franja óptima</span>
               </div>
             </>
           ) : (
             <>
-              <div className="mt-1 font-mono-tabular text-2xl font-bold text-neutral-950 dark:text-white">
+              <div className="mt-1 tabular-nums text-2xl font-bold text-[var(--md-on-surface)]">
                 {formatEuroPrecise(result.savingsEur)}
               </div>
-              <div className="mt-0.5 font-mono-tabular text-xs font-semibold text-emerald-700 dark:text-emerald-400">
-                Ahorras un {formatPercent(result.savingsPct)} esperando
+              <div className="mt-0.5 inline-flex items-center gap-1 tabular-nums text-xs font-semibold text-[var(--md-success)]">
+                <Sparkles width={13} height={13} className="h-[13px] w-[13px]" aria-hidden="true" />
+                <span>Ahorras {formatPercent(result.savingsPct)}</span>
               </div>
             </>
           )}

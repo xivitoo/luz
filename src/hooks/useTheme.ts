@@ -2,7 +2,7 @@ import {useCallback, useEffect, useState} from 'react';
 
 export type ThemeMode = 'light' | 'dark';
 
-const THEME_STORAGE_KEY = 'luz_xiviot_theme_v1';
+const THEME_STORAGE_KEY = 'xiviot-theme';
 
 function getInitialTheme(): ThemeMode {
   if (typeof document !== 'undefined' && document.documentElement.classList.contains('dark')) {
@@ -39,7 +39,7 @@ export function useTheme() {
 
     const metaTheme = document.querySelector('meta[name="theme-color"]');
     if (metaTheme) {
-      metaTheme.setAttribute('content', theme === 'dark' ? '#0f0f0f' : '#fafafa');
+      metaTheme.setAttribute('content', theme === 'dark' ? '#0e1514' : '#f4fbf9');
     }
   }, [theme]);
 

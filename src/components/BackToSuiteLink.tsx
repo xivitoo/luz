@@ -3,6 +3,7 @@ import {ArrowLeft} from 'lucide-react';
 
 interface BackToSuiteLinkProps {
   compact?: boolean;
+  iconOnly?: boolean;
   className?: string;
 }
 
@@ -10,18 +11,24 @@ export const SUITE_URL = 'https://xiviot.com/';
 
 export const BackToSuiteLink: React.FC<BackToSuiteLinkProps> = ({
   compact = false,
+  iconOnly = false,
   className = '',
 }) => {
   return (
     <a
       href={SUITE_URL}
       aria-label="Volver a la Suite"
-      className={`inline-flex items-center gap-1.5 rounded-xl border border-neutral-200 bg-neutral-50 text-neutral-800 hover:bg-neutral-100 dark:border-neutral-700 dark:bg-neutral-800 dark:text-neutral-100 dark:hover:bg-neutral-700 font-medium whitespace-nowrap shrink-0 transition-colors ${
-        compact ? 'min-h-[36px] px-2.5 py-1.5 text-xs' : 'min-h-[44px] px-3 py-2 text-xs'
+      title="Volver a la Suite"
+      className={`md-transition inline-flex items-center justify-center gap-1.5 rounded-full border border-[var(--md-outline-variant)]/55 bg-[var(--md-surface-container-lowest)] text-[var(--md-on-surface)] hover:bg-[var(--md-surface-container-high)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--md-primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--md-surface)] font-medium whitespace-nowrap shrink-0 ${
+        iconOnly
+          ? 'h-11 w-11 p-0'
+          : compact
+            ? 'min-h-[38px] px-3 py-1.5 text-xs'
+            : 'min-h-[44px] px-4 py-2 text-xs'
       } ${className}`}
     >
-      <ArrowLeft className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-      <span>Volver a la Suite</span>
+      <ArrowLeft width={15} height={15} className="h-[15px] w-[15px] shrink-0" aria-hidden="true" />
+      {!iconOnly && <span>Volver a la Suite</span>}
     </a>
   );
 };
